@@ -34,16 +34,16 @@
 An AI-powered system that allows users to interact with data using natural language.
 👉 Focus: Data + AI interaction, query understanding & intelligent responses
 
-LIVE DEMO: 
+LIVE DEMO: https://chat-with-data-ai-yn.streamlit.app/
 
----
+--- 
 
 ### 🔹 Smart Career Guidance System
 
 An AI-based system that provides career suggestions based on user input.
 👉 Focus: Machine Learning, recommendation system & decision-making
 
-LIVE DEMO :
+LIVE DEMO : https://smart-career-guidance-system-m.streamlit.app/
 
 ---
 
